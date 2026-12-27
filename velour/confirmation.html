@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Confirmation · Effortless · Velour</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/effortless-mark.svg">
+</head>
+<body class="store-page store-velour">
+  <header class="store-header">
+    <div class="store-header__inner">
+      <a class="store-brand" href="index.html">
+        <span class="store-brand__title store-brand__title--logo"><img class="effortless-logo effortless-logo--sub" src="assets/effortless-logo-dark.png" alt="Effortless — Ready. Set. Go."></span>
+        <span class="store-brand__sub">VELOUR HOUSE · UK DIRECT</span>
+      </a>
+      <nav class="store-nav" aria-label="Store navigation">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="account.html" aria-current="page">Orders</a>
+        <a href="cart.html" class="store-nav__bag">Bag (<span data-bag-count>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="store-main page-curtain">
+    <section id="confirmation-stage">
+      <p class="store-eyebrow">VELOUR RECEIPT & SUMMARY</p>
+      <h1 class="store-h1" id="confirm-heading">Velour order confirmation and receipt.</h1>
+      <p class="store-lead">Review your UK sandbox order reference, selected glueless wig specifications, and reconciled GBP total below.</p>
+
+      <div id="confirm-empty" class="empty-panel" hidden>
+        <h2>No sandbox order placed yet</h2>
+        <p>Complete a test checkout to view an itemised order reference and UK dispatch summary.</p>
+        <a class="shop-btn shop-btn--primary" href="collection.html">Start shopping</a>
+      </div>
+
+      <div id="confirm-card" class="shop-card" style="max-width:780px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;padding-bottom:1rem;border-bottom:1px solid var(--st-rule)">
+          <div>
+            <span style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--st-muted)">Order reference</span>
+            <h2 data-shop="order-id" style="font-family:var(--st-display);margin:0.15rem 0 0">RH-0001</h2>
+          </div>
+          <div class="price-align-right">
+            <span style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--st-muted)">Total paid (sandbox)</span>
+            <div style="font-size:1.45rem;font-weight:700" data-shop="total" data-pence="0">£0</div>
+          </div>
+        </div>
+        <p style="margin:1rem 0;color:var(--st-muted)">Delivery method: <strong id="confirm-delivery" style="color:var(--st-ink)">Standard UK Tracked</strong></p>
+        <div id="confirm-lines"></div>
+        <div id="confirm-breakdown" class="totals-list" style="margin-top:0.85rem"></div>
+        <div style="display:flex;gap:0.85rem;margin-top:1.35rem;flex-wrap:wrap">
+          <a class="shop-btn shop-btn--primary" data-shop="account" href="account.html">View order history →</a>
+          <a class="shop-btn shop-btn--ghost" href="collection.html">Continue browsing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="store-footer">
+    Effortless · Velour · UK direct store preview · Custom styling gallery on Instagram and TikTok @effortlesshair.uk.
+   · <a href="../index.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">All 5 concepts ↗</a>
+  </footer>
+  <script src="store.js" defer></script>
+</body>
+</html>

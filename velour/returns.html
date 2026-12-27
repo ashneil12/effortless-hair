@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Returns & Exchanges · Effortless · Velour</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/effortless-mark.svg">
+</head>
+<body class="store-page store-velour">
+  <header class="store-header">
+    <div class="store-header__inner">
+      <a class="store-brand" href="index.html">
+        <span class="store-brand__title store-brand__title--logo"><img class="effortless-logo effortless-logo--sub" src="assets/effortless-logo-dark.png" alt="Effortless — Ready. Set. Go."></span>
+        <span class="store-brand__sub">VELOUR HOUSE · UK DIRECT</span>
+      </a>
+      <nav class="store-nav" aria-label="Store navigation">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="account.html" aria-current="page">Orders</a>
+        <a href="cart.html" class="store-nav__bag">Bag (<span data-bag-count>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="store-main page-curtain">
+    <section id="returns-stage">
+      <p class="store-eyebrow">UNWORN LACE RETURNS</p>
+      <h1 class="store-h1">Start a straightforward UK return request.</h1>
+      <p class="store-lead">Try your glueless cap fit at home without cutting the lace. Unworn units with intact HD lace qualify for 14-day UK returns.</p>
+
+      <div id="returns-empty" class="empty-panel" hidden>
+        <h2>No order selected for return</h2>
+        <p>Select an order from your account history to submit a sandbox return request.</p>
+        <a class="shop-btn shop-btn--primary" href="account.html">Open order history</a>
+      </div>
+
+      <div id="returns-card" class="shop-card" style="max-width:780px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;padding-bottom:1rem;border-bottom:1px solid var(--st-rule)">
+          <div>
+            <span style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--st-muted)">Order reference</span>
+            <h2 data-shop="order-id" style="font-family:var(--st-display);margin:0.15rem 0 0">RH-0001</h2>
+          </div>
+          <div class="price-align-right">
+            <span style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--st-muted)">Original order total</span>
+            <div style="font-size:1.35rem;font-weight:700" data-shop="total" data-pence="0">£0</div>
+          </div>
+        </div>
+
+        <div id="returns-lines" style="margin:1rem 0"></div>
+        <div id="returns-breakdown" class="totals-list" style="margin-top:0.5rem"></div>
+        <p class="status-badge" data-shop="status" role="status" aria-live="polite">Eligible for 14-day UK return (unworn unit, uncut HD lace).</p>
+
+        <form id="returns-form" style="margin-top:1.25rem">
+          <div class="filter-field" style="margin-bottom:1rem">
+            <label for="ret-reason">Reason for return</label>
+            <select id="ret-reason" class="store-input" data-shop="reason">
+              <option value="fit">Cap fit or length exchange</option>
+              <option value="damage">Transit or packaging issue</option>
+              <option value="other">Changed preference (uncut lace)</option>
+            </select>
+          </div>
+          <button type="submit" class="shop-btn shop-btn--primary" data-shop="submit-return">Submit return request</button>
+        </form>
+
+        <p style="margin:1.25rem 0 0"><a class="shop-link" href="account.html">← Back to order history</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="store-footer">
+    Effortless · Velour · UK direct store preview · Custom styling gallery on Instagram and TikTok @effortlesshair.uk.
+   · <a href="../index.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">All 5 concepts ↗</a>
+  </footer>
+  <script src="store.js" defer></script>
+</body>
+</html>

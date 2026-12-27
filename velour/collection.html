@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collection · Effortless · Velour</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/effortless-mark.svg">
+</head>
+<body class="store-page store-velour">
+  <header class="store-header">
+    <div class="store-header__inner">
+      <a class="store-brand" href="index.html">
+        <span class="store-brand__title store-brand__title--logo"><img class="effortless-logo effortless-logo--sub" src="assets/effortless-logo-dark.png" alt="Effortless — Ready. Set. Go."></span>
+        <span class="store-brand__sub">VELOUR HOUSE · UK DIRECT</span>
+      </a>
+      <nav class="store-nav" aria-label="Store navigation">
+        <a href="index.html">Home</a>
+        <a href="collection.html" aria-current="page">Collection</a>
+        <a href="account.html">Orders</a>
+        <a href="cart.html" class="store-nav__bag">Bag (<span data-bag-count>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="store-main page-curtain">
+    <p class="store-eyebrow">VELOUR RANGE · SIX BASE SILHOUETTES</p>
+    <h1 class="store-h1">Warm sunlit texture across six pure bases.</h1>
+    <p class="store-lead">Search, narrow by hair texture or lace cut, shortlist favourites, and compare direct GBP prices cleanly.</p>
+
+    <section class="filter-bar" aria-label="Filter and sort six base glueless wigs">
+      <div class="filter-field">
+        <label for="f-search">Search base style</label>
+        <input id="f-search" type="search" data-shop="search" placeholder="e.g. Bone Straight, Bob, Curly">
+      </div>
+      <div class="filter-field">
+        <label for="f-collection">Texture family</label>
+        <select id="f-collection" data-shop="collection">
+          <option value="">All textures</option>
+          <option value="Straight">Straight</option>
+          <option value="Curly & Wave">Curly &amp; Wave</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="f-colour">HD Lace format</label>
+        <select id="f-colour" data-shop="colour">
+          <option value="">All HD lace</option>
+          <option value="HD 13x4">HD 13x4</option>
+          <option value="HD 13x6">HD 13x6</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="f-sort">Sort by price</label>
+        <select id="f-sort" data-shop="sort">
+          <option value="featured">Curated order</option>
+          <option value="low">Price: Low to high</option>
+          <option value="high">Price: High to low</option>
+        </select>
+      </div>
+      <div>
+        <button type="button" class="shop-btn shop-btn--ghost" data-shop="compare" disabled>Compare shortlist (0)</button>
+      </div>
+    </section>
+
+    <section class="compare-panel" data-shop="comparison" hidden aria-label="Side by side wig comparison">
+      <div class="compare-panel__head">
+        <h2>Side-by-side base comparison</h2>
+        <button type="button" class="shop-btn shop-btn--ghost shop-btn--sm" data-shop="compare-close">Close comparison</button>
+      </div>
+      <div id="comparison-grid" class="compare-grid"></div>
+    </section>
+
+    <div class="results-meta">
+      <span id="results-summary">Showing 6 base units</span>
+      <span>Direct UK GBP pricing · Zero glue required</span>
+    </div>
+
+    <div id="empty-results" class="empty-panel" hidden>
+      <h2>No base units match that filter</h2>
+      <p>Reset your search or texture selection to view all six pure glueless bases.</p>
+      <button type="button" class="shop-btn shop-btn--primary" id="clear-filters-btn">Show all six styles</button>
+    </div>
+
+    <section class="catalog-grid" data-shop="results" data-total="6" aria-label="Six glueless wig base styles">
+      <article class="catalog-card">
+        <a class="catalog-card__link" href="product.html?id=1">
+          <div class="catalog-card__body">
+            <h2 class="catalog-card__title">Bone Straight</h2>
+            <p class="catalog-card__desc">Silky raw straight glueless unit ready for immediate UK dispatch.</p>
+          </div>
+        </a>
+      </article>
+    </section>
+  </main>
+  <footer class="store-footer">
+    Effortless · Velour · UK direct store preview · Custom styling gallery on Instagram and TikTok @effortlesshair.uk.
+   · <a href="../index.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">All 5 concepts ↗</a>
+  </footer>
+  <script src="store.js" defer></script>
+</body>
+</html>

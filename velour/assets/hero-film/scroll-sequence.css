@@ -1,0 +1,75 @@
+/* Keep the poster and live copy in normal page flow without JavaScript. */
+[data-scroll-sequence] {
+  position: relative;
+  background: var(--bg, transparent);
+}
+
+[data-scroll-sequence][data-mounted="true"] {
+  min-height: 300vh;
+  min-height: var(--sequence-height, 300svh);
+}
+
+[data-scroll-sequence] > .scroll-sequence__sticky {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+[data-scroll-sequence][data-mounted="true"] > .scroll-sequence__sticky {
+  position: sticky;
+  top: 0;
+}
+
+.scroll-sequence__sticky > :is(img, canvas) {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--sequence-anchor-x, 68%) 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Leave the semantic image available to screen readers behind the canvas. */
+[data-scroll-sequence]:not([data-ready="true"]) > .scroll-sequence__sticky > canvas {
+  visibility: hidden;
+}
+
+[data-scroll-sequence][data-ready="true"] > .scroll-sequence__sticky > img {
+  opacity: 0;
+}
+
+.scroll-sequence__content {
+  box-sizing: border-box;
+  width: min(42%, 44rem);
+  margin-inline-start: 6%;
+  padding-block: 2rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 48rem), (max-aspect-ratio: 4/5) {
+  .scroll-sequence__sticky > :is(img, canvas) {
+    height: 58vh;
+    height: 58svh;
+  }
+
+  .scroll-sequence__content {
+    align-self: end;
+    width: auto;
+    margin-inline: 6%;
+    margin-top: 58vh;
+    margin-top: 58svh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-sequence][data-mounted="true"] {
+    min-height: 150vh;
+    min-height: 150svh;
+  }
+}

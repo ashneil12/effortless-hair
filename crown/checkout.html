@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK Sandbox Checkout · Effortless · Crown</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/effortless-mark.svg">
+</head>
+<body class="store-page store-crown">
+  <header class="store-header">
+    <div class="store-header__inner">
+      <a class="store-brand" href="index.html">
+        <span class="store-brand__title store-brand__title--logo"><img class="effortless-logo effortless-logo--sub" src="assets/effortless-logo-light.png" alt="Effortless — Ready. Set. Go."></span>
+        <span class="store-brand__sub">CROWN SALON · UK DIRECT</span>
+      </a>
+      <nav class="store-nav" aria-label="Store navigation">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="account.html">Orders</a>
+        <a href="cart.html" class="store-nav__bag" aria-current="page">Bag (<span data-bag-count>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="store-main page-curtain">
+    <p class="store-eyebrow">UK SANDBOX CHECKOUT</p>
+    <h1 class="store-h1">Select UK delivery and complete your Crown order.</h1>
+    <p class="store-lead">Local UK checkout sandbox. Select your courier speed, test declined-card recovery, and place a disposable test order.</p>
+
+    <div id="checkout-empty" class="empty-panel" hidden>
+      <h2>Your bag is empty</h2>
+      <p>Add a glueless wig from the collection or load a sample Bone Straight unit to test checkout.</p>
+      <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem">
+        <a class="shop-btn shop-btn--primary" href="collection.html">Browse collection</a>
+        <button type="button" class="shop-btn shop-btn--ghost" id="checkout-sample-btn">Load sample unit</button>
+      </div>
+    </div>
+
+    <div id="checkout-grid" class="two-col-shop">
+      <form id="checkout-form" class="shop-card" novalidate>
+        <h2 style="font-family:var(--st-display);margin:0 0 1rem">1. UK delivery details (disposable test data)</h2>
+        <div class="form-grid-2">
+          <div class="filter-field">
+            <label for="co-name">Full name</label>
+            <input id="co-name" class="store-input" type="text" value="Amara Okafor" required>
+          </div>
+          <div class="filter-field">
+            <label for="co-email">Email for dispatch updates</label>
+            <input id="co-email" class="store-input" type="email" value="amara.test@example.co.uk" required>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="filter-field">
+            <label for="co-address">Street address</label>
+            <input id="co-address" class="store-input" type="text" value="14 Kensington Park Road" required>
+          </div>
+          <div class="filter-field">
+            <label for="co-postcode">UK Postcode</label>
+            <input id="co-postcode" class="store-input" type="text" value="W11 3BU" required>
+          </div>
+        </div>
+
+        <h2 style="font-family:var(--st-display);margin:1.35rem 0 0.8rem">2. Choose UK courier speed</h2>
+        <label class="radio-card">
+          <input type="radio" name="delivery" value="standard" data-shop="standard" checked>
+          <span><strong>Standard UK Tracked · Free</strong><br><small style="color:var(--st-muted)">Royal Mail Tracked 48 · Arrives in 2 to 3 working days.</small></span>
+        </label>
+        <label class="radio-card">
+          <input type="radio" name="delivery" value="express" data-shop="express">
+          <span><strong>Next-Day Royal Mail Special Delivery · £9</strong><br><small style="color:var(--st-muted)">Guaranteed next working day before 1pm with full signature cover.</small></span>
+        </label>
+
+        <h2 style="font-family:var(--st-display);margin:1.35rem 0 0.8rem">3. Sandbox payment test mode</h2>
+        <label class="radio-card">
+          <input type="radio" name="payment" value="approve" data-shop="approve" checked>
+          <span><strong>Approve test payment</strong><br><small style="color:var(--st-muted)">Creates a local sandbox order reference and receipt. No real card is charged.</small></span>
+        </label>
+        <label class="radio-card">
+          <input type="radio" name="payment" value="decline" data-shop="decline">
+          <span><strong>Simulate declined card</strong><br><small style="color:var(--st-muted)">Tests error recovery while keeping your wig bag and delivery selection intact.</small></span>
+        </label>
+
+        <p class="status-msg" data-shop="message" role="alert" aria-live="polite"></p>
+        <button type="submit" class="shop-btn shop-btn--primary shop-btn--full" data-shop="pay">Pay (Sandbox)</button>
+        <p style="margin:0.85rem 0 0;font-size:0.82rem;color:var(--st-muted)">Need to view a saved receipt? <a class="shop-link" href="confirmation.html">Open order confirmation</a>.</p>
+      </form>
+
+      <aside class="shop-card checkout-summary-aside" aria-label="Checkout order summary">
+        <h2 style="font-family:var(--st-display);margin:0 0 0.85rem">Bag summary</h2>
+        <div id="checkout-lines"></div>
+        <div class="totals-list">
+          <div class="totals-row"><span>Subtotal</span><span id="co-subtotal">£0</span></div>
+          <div class="totals-row" id="co-discount-row" hidden><span>Launch discount</span><span id="co-discount">−£0</span></div>
+          <div class="totals-row"><span>UK delivery</span><span id="co-shipping">Free</span></div>
+          <div class="totals-row totals-row--grand"><span>Total due</span><strong data-shop="total" data-pence="0">£0</strong></div>
+        </div>
+        <a class="shop-link" href="cart.html">← Edit bag</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="store-footer">
+    Effortless · Crown · UK direct store preview · Custom styling gallery on Instagram and TikTok @effortlesshair.uk.
+   · <a href="../index.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">All 5 concepts ↗</a>
+  </footer>
+  <script src="store.js" defer></script>
+</body>
+</html>

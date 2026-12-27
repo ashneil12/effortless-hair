@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Bag · Effortless · Crown</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/effortless-mark.svg">
+</head>
+<body class="store-page store-crown">
+  <header class="store-header">
+    <div class="store-header__inner">
+      <a class="store-brand" href="index.html">
+        <span class="store-brand__title store-brand__title--logo"><img class="effortless-logo effortless-logo--sub" src="assets/effortless-logo-light.png" alt="Effortless — Ready. Set. Go."></span>
+        <span class="store-brand__sub">CROWN SALON · UK DIRECT</span>
+      </a>
+      <nav class="store-nav" aria-label="Store navigation">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="account.html">Orders</a>
+        <a href="cart.html" class="store-nav__bag" aria-current="page">Bag (<span data-bag-count>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="store-main page-curtain">
+    <p class="store-eyebrow">CROWN BAG DOCKET</p>
+    <h1 class="store-h1">Confirm quantities, finish, and launch code.</h1>
+    <p class="store-lead">Edit quantities, reopen any wig configuration, or apply UK launch code EFFORTLESS10 before checkout.</p>
+
+    <div id="cart-undo" class="availability-note" hidden>
+      Item removed from your bag. <button type="button" class="shop-link" id="cart-undo-btn">Undo removal</button>
+    </div>
+
+    <section id="cart-stage">
+      <div id="cart-empty" class="empty-panel">
+        <h2>Your shopping bag is currently empty</h2>
+        <p>Choose one of the six base glueless wigs from the collection or load a sample Bone Straight unit to preview checkout.</p>
+        <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem">
+          <a class="shop-btn shop-btn--primary" href="collection.html">Browse six styles</a>
+          <button type="button" class="shop-btn shop-btn--ghost" id="load-sample-bag-btn">Load sample Bone Straight unit</button>
+        </div>
+      </div>
+
+      <div id="cart-summary" class="two-col-shop" hidden>
+        <div class="shop-card">
+          <div id="cart-lines"></div>
+        </div>
+
+        <aside class="shop-card" aria-label="Bag totals and launch code">
+          <h2 style="font-family:var(--st-display);margin:0 0 0.75rem">Order summary</h2>
+          <label for="coupon-code" style="font-size:0.76rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--st-muted)">UK launch code (try EFFORTLESS10)</label>
+          <div class="coupon-row">
+            <input id="coupon-code" class="store-input" type="text" data-shop="code" placeholder="Enter EFFORTLESS10">
+            <button type="button" class="shop-btn shop-btn--ghost" data-shop="apply">Apply</button>
+          </div>
+          <p class="status-msg" data-shop="message" role="status" aria-live="polite"></p>
+
+          <div class="totals-list">
+            <div class="totals-row"><span>Subtotal</span><span id="cart-subtotal">£0</span></div>
+            <div class="totals-row" id="cart-discount-row" hidden><span>Launch discount (10%)</span><span id="cart-discount">−£0</span></div>
+            <div class="totals-row"><span>Standard UK Tracked</span><span>Free</span></div>
+            <div class="totals-row totals-row--grand"><span>Estimated total</span><strong data-shop="total" data-pence="0">£0</strong></div>
+          </div>
+
+          <a class="shop-btn shop-btn--primary shop-btn--full" data-shop="checkout" href="checkout.html">Proceed to checkout →</a>
+          <p style="margin:0.85rem 0 0;font-size:0.8rem;color:var(--st-muted)">Local sandbox preview: no live card is charged during checkout testing.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="store-footer">
+    Effortless · Crown · UK direct store preview · Custom styling gallery on Instagram and TikTok @effortlesshair.uk.
+   · <a href="../index.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">All 5 concepts ↗</a>
+  </footer>
+  <script src="store.js" defer></script>
+</body>
+</html>

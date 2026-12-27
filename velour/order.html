@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Tracking · Effortless · Velour</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/effortless-mark.svg">
+</head>
+<body class="store-page store-velour">
+  <header class="store-header">
+    <div class="store-header__inner">
+      <a class="store-brand" href="index.html">
+        <span class="store-brand__title store-brand__title--logo"><img class="effortless-logo effortless-logo--sub" src="assets/effortless-logo-dark.png" alt="Effortless — Ready. Set. Go."></span>
+        <span class="store-brand__sub">VELOUR HOUSE · UK DIRECT</span>
+      </a>
+      <nav class="store-nav" aria-label="Store navigation">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="account.html" aria-current="page">Orders</a>
+        <a href="cart.html" class="store-nav__bag">Bag (<span data-bag-count>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="store-main page-curtain">
+    <section id="order-stage">
+      <p class="store-eyebrow">DISPATCH & QUALITY CHECK</p>
+      <h1 class="store-h1">Follow your wig from lace check to doorstep.</h1>
+      <p class="store-lead">Every Effortless unit passes HD Swiss lace inspection and elastic-band tension checks before UK dispatch.</p>
+
+      <div id="order-empty" class="empty-panel" hidden>
+        <h2>No active order selected</h2>
+        <p>Place a sandbox order or pick one from your order history to inspect fulfilment stages.</p>
+        <a class="shop-btn shop-btn--primary" href="account.html">Return to orders</a>
+      </div>
+
+      <div id="order-card" class="shop-card">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;padding-bottom:1rem;border-bottom:1px solid var(--st-rule)">
+          <div>
+            <span style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--st-muted)">Order reference</span>
+            <h2 data-shop="order-id" style="font-family:var(--st-display);margin:0.15rem 0 0">RH-0001</h2>
+          </div>
+          <div>
+            <span class="status-badge" id="order-status">Delivered</span>
+          </div>
+          <div class="price-align-right">
+            <span style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--st-muted)">Order total</span>
+            <div style="font-size:1.35rem;font-weight:700" data-shop="total" data-pence="0">£0</div>
+          </div>
+        </div>
+
+        <ol class="timeline-list" data-shop="timeline" aria-label="UK fulfilment timeline">
+          <li class="timeline-step"><strong>1. Order confirmed</strong><span>Reference issued and unit reserved in UK studio.</span></li>
+          <li class="timeline-step"><strong>2. HD lace &amp; knot QC</strong><span>Pre-plucked hairline and glueless band verified.</span></li>
+          <li class="timeline-step"><strong>3. Royal Mail dispatch</strong><span>Tracked UK parcel handed to courier with signature cover.</span></li>
+          <li class="timeline-step"><strong>4. Delivered</strong><span>Ready to wear straight from the satin dust bag.</span></li>
+        </ol>
+
+        <div id="order-lines"></div>
+        <div id="order-breakdown" class="totals-list" style="margin-top:0.85rem"></div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.35rem;flex-wrap:wrap">
+          <a class="shop-link" href="account.html">← All orders</a>
+          <div id="order-return-wrap">
+            <a class="shop-btn shop-btn--ghost" data-shop="return" href="returns.html">Request a return</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="store-footer">
+    Effortless · Velour · UK direct store preview · Custom styling gallery on Instagram and TikTok @effortlesshair.uk.
+   · <a href="../index.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">All 5 concepts ↗</a>
+  </footer>
+  <script src="store.js" defer></script>
+</body>
+</html>

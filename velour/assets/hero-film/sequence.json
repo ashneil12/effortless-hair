@@ -1,0 +1,29 @@
+{
+  "source_info": {
+    "width": 3840,
+    "height": 2160,
+    "r_frame_rate": "24/1",
+    "duration": "6.000000",
+    "nb_frames": "144"
+  },
+  "raw_count": 144,
+  "active_span": [
+    0,
+    143
+  ],
+  "frames": 72,
+  "frame_size": [
+    1920,
+    1080
+  ],
+  "total_kb": 9492.7,
+  "avg_kb": 131.8,
+  "corner_hex": "#be9d84",
+  "detail": {
+    "frame_size": [
+      3840,
+      2160
+    ],
+    "total_kb": 23102.8
+  }
+}

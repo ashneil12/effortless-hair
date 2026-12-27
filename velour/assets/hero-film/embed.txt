@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="./hero-film/scroll-sequence.css">
+<section data-scroll-sequence data-frames="./hero-film/frames/" data-frames-4k="./hero-film/frames-4k/" data-count="72"
+         data-anchor-x="0.64" style="--bg:#be9d84">
+  <div class="scroll-sequence__sticky">
+    <img src="./hero-film/frames/frame_001.webp" alt="Black model wearing a 20-inch Deep Curly glueless wig turning gently into warm afternoon sunlight and lifting her curls." width="1920" height="1080" fetchpriority="high">
+    <canvas aria-hidden="true"></canvas>
+    <div class="scroll-sequence__content"><!-- Live heading, explanation and action --></div>
+  </div>
+</section>
+<script type="module" src="./hero-film/scroll-sequence.js"></script>
