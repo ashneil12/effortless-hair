@@ -1,6 +1,6 @@
 .muse{--bg:#fff5ef;--paper:#f8cbd7;--ink:#5d112e;--radius:42px;--display:Muse,Georgia}
 header,.mag,.pins,.boardcall{background:var(--paper)}header{height:76px}.brand{font-style:italic}
-[data-page=index] header .brand--logo .effortless-brand-img{height:24px;opacity:.72}
+[data-page=index] header .brand--logo{opacity:0;pointer-events:none}
 .mag{overflow:hidden}.mag h1{font:italic 20vw/.96 Muse;letter-spacing:-.085em;text-align:center;padding:0 .1em .08em 0}
 .cover{position:relative;display:grid;grid-template-columns:29% 42% 29%;margin-top:-3.6vw;padding-bottom:7vw}
 .cover>div:first-child{padding:8vw 0 0 4vw}.cover h2{font-size:4.9vw;margin:1.8vw 0 2.6vw}
@@ -56,4 +56,11 @@ header{height:66px}.cover{display:flex;flex-direction:column;align-items:center;
 @media (max-width: 700px) {
   .mag h1.muse-masthead { padding: 18px var(--pad) 26px; }
   .mag h1.muse-masthead img { width: 84vw; }
+}
+
+/* Prevent magazine cover video from overlapping Effortless tagline */
+.muse .mag h1.muse-masthead { padding: 2.4vw var(--pad) 2.6vw; }
+.muse .mag .cover { margin-top: 0; }
+@media (max-width: 700px) {
+  .muse .mag h1.muse-masthead { padding: 18px var(--pad) 22px; }
 }
